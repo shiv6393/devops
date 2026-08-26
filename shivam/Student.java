@@ -1,0 +1,8 @@
+public class Student{
+int rollNo;
+String name;
+String branch;
+Student(int rollNo,String name,String branch){
+this.rollNo=rollNo;
+this.name=name;
+this.branch=branch;}}
